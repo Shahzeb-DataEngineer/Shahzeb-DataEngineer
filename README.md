@@ -33,7 +33,7 @@ Stars: <b>0</b><br/>
 Contributions: <b>314</b><br/>
 Longest streak: <b>24 days</b><br/>
 Followers: <b>13</b><br/>
-Merged PRs: <b>26</b>
+Merged PRs: <b>27</b>
 
 </td>
 <td width="28%" valign="top">
@@ -70,7 +70,7 @@ I build reliable data pipelines, from ingestion to analytics-ready datasets. Day
 - Contributing to **delta-rs** (Delta Lake, Rust) and maintaining my open pull requests across the data stack
 - Research: fault-injection benchmarking for data quality monitoring, and CDC strategies on Delta Lake under late-arriving updates
 
-## Open-source contributions: <!-- merged-prs -->26<!-- /merged-prs --> merged pull requests
+## Open-source contributions: <!-- merged-prs -->27<!-- /merged-prs --> merged pull requests
 
 | Project | Merged | Pull requests | What I contributed |
 |---|---|---|---|
@@ -85,8 +85,8 @@ I build reliable data pipelines, from ingestion to analytics-ready datasets. Day
 | [sqlfluff/sqlfluff](https://github.com/sqlfluff/sqlfluff) | 1 | [#8715](https://github.com/sqlfluff/sqlfluff/pull/8715) | Removed outdated Snowflake USING note from Rule ST07 |
 | [airbytehq/airbyte](https://github.com/airbytehq/airbyte) | 1 | [#88468](https://github.com/airbytehq/airbyte/pull/88468) | Fixed dead low-code CDK sample connector links |
 | [canonical/starbase](https://github.com/canonical/starbase) | 2 | [#638](https://github.com/canonical/starbase/pull/638), [#649](https://github.com/canonical/starbase/pull/649) | `llms.txt` description from `index.rst`; removed stale ruff overrides entries |
-| [canonical/craft-cli](https://github.com/canonical/craft-cli) | 1 | [#531](https://github.com/canonical/craft-cli/pull/531) | pytest-plugin record tests: negative emitter assertions via RecordingEmitter assert_no_* helpers (closes #526) |
-Also in review: [Filament #757](https://github.com/galaxy-io/filament/pull/757) (Trello source) and [#828](https://github.com/galaxy-io/filament/pull/828) (Postgres sink enum/domain cast fix), [vLLM #68358](https://github.com/vllm-project/vllm/pull/68358) (detokenizer flush fix), [craft-cli #527](https://github.com/canonical/craft-cli/pull/527) (progress bar total-0 fix), [trino-python-client #654](https://github.com/trinodb/trino-python-client/pull/654), [dbt #17321](https://github.com/dbt-labs/dbt/pull/17321), [#17338](https://github.com/dbt-labs/dbt/pull/17338) (fractional freshness count warning), and [#17363](https://github.com/dbt-labs/dbt/pull/17363) (fail_fast from dbt_project.yml flags), [Airflow #77487](https://github.com/apache/airflow/pull/77487), [Dagster #34566](https://github.com/dagster-io/dagster/pull/34566) (columnar packing fix), [Iceberg #19436](https://github.com/apache/iceberg/pull/19436) (Evaluator NULL-matching fix), and pull requests in Chroma, Apache Iceberg, lakeFS, and Canonical projects.
+| [canonical/craft-cli](https://github.com/canonical/craft-cli) | 2 | [#527](https://github.com/canonical/craft-cli/pull/527), [#531](https://github.com/canonical/craft-cli/pull/531) | Progress bar accepts a total of 0 (closes #350); pytest-plugin record tests: negative emitter assertions via RecordingEmitter assert_no_* helpers (closes #526) |
+Also in review: [Filament #757](https://github.com/galaxy-io/filament/pull/757) (Trello source) and [#828](https://github.com/galaxy-io/filament/pull/828) (Postgres sink enum/domain cast fix), [vLLM #68358](https://github.com/vllm-project/vllm/pull/68358) (detokenizer flush fix), [trino-python-client #654](https://github.com/trinodb/trino-python-client/pull/654), [dbt #17321](https://github.com/dbt-labs/dbt/pull/17321), [#17338](https://github.com/dbt-labs/dbt/pull/17338) (fractional freshness count warning), and [#17363](https://github.com/dbt-labs/dbt/pull/17363) (fail_fast from dbt_project.yml flags), [Airflow #77487](https://github.com/apache/airflow/pull/77487), [Dagster #34566](https://github.com/dagster-io/dagster/pull/34566) (columnar packing fix), [Iceberg #19436](https://github.com/apache/iceberg/pull/19436) (Evaluator NULL-matching fix), and pull requests in Chroma, Apache Iceberg, lakeFS, and Canonical projects.
 
 Previously validated the Databricks Zerobus sink for Galaxy's Filament, which shipped in Filament v0.24.0.
 
