@@ -99,6 +99,11 @@ Previously validated the Databricks Zerobus sink for Galaxy's Filament, which sh
 - **Architecture:** Medallion Architecture, CDC, Delta Lake MERGE, Dimensional Modeling
 - **Testing and quality:** pytest, Rust tests, SQL validation
 
+## Certifications
+
+- **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** — Microsoft, Dec 2026 (910/1000)
+- **Data Engineer Associate** — DataCamp, Jun 2026
+
 ## Experience and education
 
 - **Associate Data Engineer** — Alphabridge Consulting, Lahore (Aug – Sep 2026)
